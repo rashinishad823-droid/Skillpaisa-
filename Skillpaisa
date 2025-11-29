@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skillpaisa - Learn & Earn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Skillpaisa</h1>
+        <p>Learn Skills. Earn Money. Grow Your Career.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="howitworks.html">How It Works</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Start Learning Today</h2>
+        <p>Unlock your potential and start earning from your skills.</p>
+        <a class="btn" href="courses.html">Browse Courses</a>
+    </section>
+
+    <section class="features">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step"><h3>Learn</h3><p>Take courses in your preferred skills.</p></div>
+            <div class="step"><h3>Practice</h3><p>Build projects and enhance your expertise.</p></div>
+            <div class="step"><h3>Earn</h3><p>Use your skills to generate income.</p></div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>Success Stories</h2>
+        <p>"Skillpaisa helped me earn my first $500 online!" - Priya</p>
+        <p>"The courses are top-notch and easy to follow." - Aman</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Skillpaisa | Follow us on social media</p>
+    </footer>
+</body>
+</html>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 50px 20px;
+    text-align: center;
+    background: #ff6600;
+    color: white;
+}
+
+.hero .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: white;
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.features, .testimonials, .courses, .howitworks, .about, .contact {
+    padding: 30px 20px;
+    background: white;
+    margin: 20px auto;
+    max-width: 1000px;
+    border-radius: 8px;
+}
+
+.features .steps {
+    display: flex;
+    justify-content: space-around;
+}
+
+.features .step {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
